@@ -10,7 +10,7 @@ Use this plugin to create JIRA items for failed tests directly from the Ready! A
 * Pro license: The plugin requires a Pro license for one or several Ready! API tools, or for the entire product.
 
 #### Working With the Plugin
-* [Installing and Removing the Plugin]()
+* [Installing and Removing the Plugin](Installing-and-Removing-the-Plugin)
 * [Configuring Plugin Settings]()
 * [Creating JIRA Items]()
 
