@@ -1,6 +1,5 @@
-## Installing the JIRA Integration Plugin
-
 To install the plugin:
+
 1. Launch Ready! API.
 
 2. Click **Plugin Manager** on the toolbar:
