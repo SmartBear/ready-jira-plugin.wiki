@@ -10,7 +10,7 @@ The entire procedure is as follows:
  
   ![](https://github.com/SmartBear/rapi-jira-plugin/wiki-images/click-jira-toolbar-item.png)
 
-  The **Create a new JIRA issue** dialog will appear:
+  The **Create a new JIRA item** dialog will appear:
  
    ![](https://github.com/SmartBear/rapi-jira-plugin/wiki-images/create-jira-issue-dialog.png)
 
