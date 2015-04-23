@@ -1,3 +1,5 @@
+#### About
+
 Use the **JIRA Integration** plugin to create JIRA items for failed tests directly from the [**Ready! API**](http://smartbear.com/product/ready-api-family/overview/) IDE.
 
 #### Plugin Info
