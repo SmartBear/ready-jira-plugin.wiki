@@ -17,4 +17,5 @@ You can request a Pro trial license at the [SmartBear website](http://smartbear.
 * [Removing the Plugin](Removing-the-Plugin)
 
 #### Technical Support
-SmartBear does not provide technical support for the plugin. In case you have issues, try searching the SmartBear Community for solution. You can also change the sources from the GitHub repository and recompile the plugin yourself.
+SmartBear does not provide technical support for the plugin.<br/>
+In case you have issues, try searching the SmartBear Community for solution. You can also change the sources from the GitHub repository and recompile the plugin yourself.
