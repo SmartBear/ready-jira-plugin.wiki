@@ -1,0 +1,12 @@
+To remove the plugin:
+
+1.	In Ready! API, select **Plugin Manager** from the toolbar:
+ 
+2.	The **Plugin Manager** dialog will appear. It lists all the installed Ready! API plugins (see the image below).
+
+3.	In the dialog, select the **JIRA Integration Plugin** and click **Uninstall Plugin**.
+    If the plugin was uninstalled successfully, you will see an appropriate message.
+
+4.	Close the **Plugin Manager** dialog.
+
+5.	Restart Ready! API in order for changes to take effect.
