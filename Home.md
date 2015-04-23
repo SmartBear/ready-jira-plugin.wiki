@@ -7,11 +7,25 @@ Use the **JIRA Integration** plugin to create JIRA items for failed tests direct
 
 
 ####  Requirements 
-* JIRA versions: 5.x, 6.x
-* Ready! API versions:  1.2.2 and later
-* Pro license: The plugin requires a SoapUI NG Pro license.<br/> 
-If you do not have it, you can request a SoapUI NG Pro trial at the [SmartBear website](http://smartbear.com/product/ready-api/soapui-ng/free-trial/).
-* Permissions: You need permissions for creating items in your JIRA project. 
+
+<table>
+<tr>
+<td>JIRA versions:</td>
+<td>5.x, 6.x</td>
+</tr>
+<tr>
+<td><nobr>Ready! API versions:</nobr></td>
+<td>1.2.2 and later</td>
+</tr>
+<tr>
+<td>Pro license:</td>
+<td>The plugin requires a SoapUI NG Pro license.<br/>If you do not have it, you can request a SoapUI NG Pro trial at the <a href="http://smartbear.com/product/ready-api/soapui-ng/free-trial/">SmartBear website</a>.</td>
+</tr>
+<tr>
+<td>Permissions:</td>
+<td>You need permissions for creating items in your JIRA project.</td>
+</tr>
+</table>
 
 #### Working With the Plugin
 * [Installing the Plugin](Installing-the-Plugin)
