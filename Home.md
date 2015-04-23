@@ -31,8 +31,9 @@ Use the **JIRA Integration** plugin to create JIRA items for failed tests direct
 * [Installing the Plugin](Installing-the-Plugin)
 * [Configuring Plugin Settings](Configuring-Plugin-Settings)
 * [Creating JIRA Items](Creating-JIRA-Items)
+* [Troubleshooting](Troubleshooting)
 * [Removing the Plugin](Removing-the-Plugin)
 
 #### Technical Support
 SmartBear does not provide technical support for the plugin.<br/>
-In case you have issues, try searching the SmartBear Community for solution. You can also change the sources from the GitHub repository and recompile the plugin yourself.
+In case you have issues, check out [Troubleshooting](Troubleshooting) topic, or try searching the [SmartBear Community](http://community.smartbear.com/) for solution.<br/>You can also change the sources from the GitHub repository and recompile the plugin yourself.
