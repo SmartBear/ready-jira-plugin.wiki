@@ -1,18 +1,18 @@
 Use this plugin to create JIRA items for failed tests directly from the Ready! API IDE.
 
-**Plugin version:**	1.0
-**GitHub repository:**	[https://github.com/SmartBear/rapi-jira-plugin](https://github.com/SmartBear/rapi-jira-plugin)
+#### Plugin Info
+* Plugin version: 1.0
+* GitHub repository:  [https://github.com/SmartBear/rapi-jira-plugin](https://github.com/SmartBear/rapi-jira-plugin)
 
-### Requirements
-* JIRA versions: 5.x, 6.x.
-* Ready! API versions: 1.3 and later.
-* The plugin requires a Pro license for one or several Ready! API tools, or for the entire product.
+####  Requirements 
+* JIRA versions: 5.x, 6.x
+* Ready! API versions:  1.3 and later
+* Pro license: The plugin requires a Pro license for one or several Ready! API tools, or for the entire product.
 
-### Technical Support
+#### Working With the Plugin
+* [Installing and Removing the Plugin]()
+* [Configuring Plugin Settings]()
+* [Creating JIRA Items]()
+
+#### Technical Support
 SmartBear does not provide technical support for the plugin. In case you have issues, try searching the SmartBear Community for solution. You can also change the sources from the GitHub repository and recompile the plugin yourself.
-
-### Working With the Plugin
-[Installing and Removing the Plugin]()
-[Configuring Plugin Settings]()
-[Using the Plugin]()
-
