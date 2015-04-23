@@ -1,15 +1,16 @@
 Use the **JIRA Integration** plugin to create JIRA items for failed tests directly from the [**Ready! API**](http://smartbear.com/product/ready-api-family/overview/) IDE.
 
 #### Plugin Info
+* Author: SmartBear Software (<http://smartbear.com>)
 * Plugin version: 1.0
-* GitHub repository:  [https://github.com/SmartBear/rapi-jira-plugin](https://github.com/SmartBear/rapi-jira-plugin)
-* Author: SmartBear Software (smartbear.com)
+* GitHub repository:  <https://github.com/SmartBear/rapi-jira-plugin>
+
 
 ####  Requirements 
 * JIRA versions: 5.x, 6.x
-* Ready! API versions:  1.3 and later
-* Pro license: The plugin requires a Pro license for one or several Ready! API tools, or for the entire product.<br/> 
-You can request a Pro trial license at the [SmartBear website](http://smartbear.com/product/ready-api-family/free-trial/).
+* Ready! API versions:  1.2.2 and later
+* Pro license: The plugin requires a SoapUI NG Pro license.<br/> 
+If you do not have it, you can request a SoapUI NG Pro trial at the [SmartBear website](http://smartbear.com/product/ready-api/soapui-ng/free-trial/).
 
 #### Working With the Plugin
 * [Installing the Plugin](Installing-the-Plugin)
