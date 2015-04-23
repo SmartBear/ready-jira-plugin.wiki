@@ -8,13 +8,16 @@ You need to configure the plugin before using it:
 
 3. Specify the following values:
 
-  * Username – Your user account in JIRA.
+  * **Username** – Your user account in JIRA.
+
     **Important:** Specify your user account, not the email that you specify to login to JIRA in a web browser. You can find the user name your JIRA profile’s settings.
+
   * **Password** – The password that you use for logging in.
+
   * **JIRA server URL** – The URL of the JIRA instance you use. If you do not know the URL, ask your system administrator for help.
 
 4. Click **OK** to save the changes and to close the dialog.
 
-Now the plugin is ready for work. See [Creating JIRA Items](Creating-JIRA-Items) for information on using the plugin.
+Now the plugin is ready for work. See [**Creating JIRA Items**](Creating-JIRA-Items) for information on using the plugin.
 
 
