@@ -32,4 +32,4 @@ The entire procedure is as follows:
 
   Otherwise, you will see an error message.
 
-For information on possible problems, see [**Typical Issues**](Typical-Issues).
+For information on typical issues, see [**Troubleshooting**](Troubleshooting).
