@@ -6,4 +6,6 @@
 
 [Creating JIRA Items](Creating-JIRA-Items)
 
+[Troubleshooting](Troubleshooting)
+
 [Removing the Plugin](Removing-the-Plugin)
