@@ -1,4 +1,4 @@
-[Home: About JIRA Integration Plugin](About-JIRA-Integration-Plugin)
+[Home: About the Plugin](About-JIRA-Integration-Plugin)
 
 [Installing the Plugin](Installing-the-Plugin)
 
