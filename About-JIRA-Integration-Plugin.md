@@ -8,7 +8,6 @@ Use this plugin to create JIRA items for failed tests directly from the Ready! A
 * JIRA versions: 5.x, 6.x
 * Ready! API versions:  1.3 and later
 * Pro license: The plugin requires a Pro license for one or several Ready! API tools, or for the entire product.
-
   To try the plugin you can request a Pro trial license at the [SmartBear website](http://smartbear.com/product/ready-api-family/free-trial/).
 
 #### Working With the Plugin
