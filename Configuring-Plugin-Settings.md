@@ -2,9 +2,13 @@ You need to configure the plugin before using it:
 
 1. In Ready! API, click **Preferences** on the toolbar:
  
+  ![](https://github.com/SmartBear/rapi-jira-plugin/wiki-images/preferences-toolbar-item.png)
+
    This will open the Ready! API Preferences dialog (see the image below).
 
 2. To view the plugin settings, select **JIRA** from the menu on the left of the dialog. You will see the settings on the right:
+
+  ![](https://github.com/SmartBear/rapi-jira-plugin/wiki-images/plugin-settings-dialog.png)
 
 3. Specify the following values:
 
