@@ -16,7 +16,7 @@ To install the plugin:
   * Find the **JIRA Integration Plugin**, and 
   * Click **Install/Upgrade Plugin**:
 
-![](https://github.com/SmartBear/rapi-jira-plugin/wiki-images/plugin-browser-dialog.png)
+    ![](https://github.com/SmartBear/rapi-jira-plugin/wiki-images/plugin-browser-dialog.png)
 
   Ready! API will ask your confirmation for downloading and installing the plugin:
 
