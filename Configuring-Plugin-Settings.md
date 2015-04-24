@@ -2,13 +2,13 @@ You need to configure the plugin before using it:
 
 1. In Ready! API, click **Preferences** on the toolbar:
  
-  ![The Preferences toolbar item](/SmartBear/rapi-jira-plugin/wiki/images/preferences-toolbar-item.png)
+  ![The Preferences toolbar item](/SmartBear/ready-jira-plugin/wiki/images/preferences-toolbar-item.png)
 
    This will open the Ready! API Preferences dialog (see the image below).
 
 2. To view the plugin settings, select **JIRA** from the menu on the left of the dialog. You will see the settings on the right:
 
-  ![The Plugin Settings dailog](/SmartBear/rapi-jira-plugin/wiki/images/plugin-settings-dialog.png)
+  ![The Plugin Settings dailog](/SmartBear/ready-jira-plugin/wiki/images/plugin-settings-dialog.png)
 
 3. Specify the following values:
 
@@ -20,7 +20,7 @@ You need to configure the plugin before using it:
 
   * **JIRA server URL** – The URL of the JIRA instance you use. If you do not know the URL, ask your system administrator for help.
 
-  **Important:** Make sure to enter the protocol name properly. JIRA SaaS uses HTTPS, not HTTP. Specifying the HTTP protocol in the URL will cause issues.
+  **Important:** Make sure to enter the protocol name properly. JIRA SaaS uses _http**s**://_, not _http://_. Specifying the HTTP protocol in the URL will cause issues.
 
 4. Click **OK** to save the changes and to close the dialog.
 
