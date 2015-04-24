@@ -3,7 +3,7 @@ Use the **JIRA Integration** plugin to create JIRA items for failed tests direct
 #### Plugin Info
 * Author: SmartBear Software (<http://smartbear.com>)
 * Plugin version: 1.0
-* GitHub repository:  <https://github.com/SmartBear/rapi-jira-plugin>
+* GitHub repository:  <https://github.com/SmartBear/ready-jira-plugin>
 
 
 ####  Requirements 
