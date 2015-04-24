@@ -36,4 +36,4 @@ To install the plugin:
 
 6. **Click Close**.
 
-**Important:** Before using the plugin, you need to [**configure its settings**](Configure-Plugin-Settings).
+**Important:** Before using the plugin, you need to [**configure its settings**](Configuring-Plugin-Settings).
