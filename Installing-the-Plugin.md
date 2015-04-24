@@ -4,11 +4,11 @@ To install the plugin:
 
 2. Click **Plugin Manager** on the toolbar:
 
-  [[wiki-images/plugin-manager-toolbar-item.png]]
+  ![Plugin Manager toolbar item](http://github.com/avkuzin/SmartBear/rapi-jira-plugin.git/wiki/wiki-images/plugin-manager-toolbar-item.png?raw=true)
 
 3. This will invoke the Plugin Manager dialog box. Click **Browse Plugin Repository** in it:
  
-  [/wiki-images/plugin-manager-dialog.png]
+  ![](/wiki-images/plugin-manager-dialog.png)
 
 4. The **Plugin Browser** dialog will appear. It lists available plugins (see the image below).
 
