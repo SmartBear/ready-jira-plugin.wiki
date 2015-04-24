@@ -20,6 +20,8 @@ You need to configure the plugin before using it:
 
   * **JIRA server URL** – The URL of the JIRA instance you use. If you do not know the URL, ask your system administrator for help.
 
+  **Important:** Make sure to enter the protocol name properly. JIRA SaaS uses HTTPS, not HTTP. Specifying the HTTP protocol in the URL will cause issues.
+
 4. Click **OK** to save the changes and to close the dialog.
 
 Now the plugin is ready for work. See [**Creating JIRA Items**](Creating-JIRA-Items) for information on using the plugin.
