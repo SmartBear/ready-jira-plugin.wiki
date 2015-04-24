@@ -4,11 +4,11 @@ To install the plugin:
 
 2. Click **Plugin Manager** on the toolbar:
 
-  ![Plugin Manager Toolbar Item](/SmartBear/rapi-jira-plugin/wiki/images/plugin-manager-toolbar-item.png)
+  ![Plugin Manager Toolbar Item](/SmartBear/ready-jira-plugin/wiki/images/plugin-manager-toolbar-item.png)
 
 3. This will invoke the Plugin Manager dialog box. Click **Browse Plugin Repository** in it:
  
-  ![Plugin Manager Dialog](/SmartBear/rapi-jira-plugin/wiki/images//plugin-manager-dialog.png)
+  ![Plugin Manager Dialog](/SmartBear/ready-jira-plugin/wiki/images//plugin-manager-dialog.png)
 
 4. The **Plugin Browser** dialog will appear. It lists available plugins (see the image below).
 
@@ -16,11 +16,11 @@ To install the plugin:
   * Find the **JIRA Integration Plugin**, and 
   * Click **Install/Upgrade Plugin**:
 
-    ![Plugin Browser Dialog](/SmartBear/rapi-jira-plugin/wiki/images/plugin-browser-dialog.png)
+    ![Plugin Browser Dialog](/SmartBear/ready-jira-plugin/wiki/images/plugin-browser-dialog.png)
 
   Ready! API will ask your confirmation for downloading and installing the plugin:
 
-  ![Message - Plugin Installed](/SmartBear/rapi-jira-plugin/wiki/images/install-plugin-confirmation-message.png)
+  ![Message - Plugin Installed](/SmartBear/ready-jira-plugin/wiki/images/install-plugin-confirmation-message.png)
 
   Click **Yes**. 
 
@@ -32,7 +32,7 @@ To install the plugin:
 
 5.  After installing the plugin, click **OK** in the Plugin Browser dialog to close it. You will return back to the Plugin Manager, where you will see the installed JIRA Integration plugin:
 
-  ![The JIRA Integration Plugin in the Plugin Manager dialog](/SmartBear/rapi-jira-plugin/wiki/images/plugin-manager-dialog-with-installed-plugin.png)
+  ![The JIRA Integration Plugin in the Plugin Manager dialog](/SmartBear/ready-jira-plugin/wiki/images/plugin-manager-dialog-with-installed-plugin.png)
 
 6. **Click Close**.
 
