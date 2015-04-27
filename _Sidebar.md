@@ -1,3 +1,5 @@
+##### Plugin Documentation
+
 [About the Plugin](About-the-JIRA-Integration-Plugin)
 
 [Installing the Plugin](Installing-the-Plugin)
