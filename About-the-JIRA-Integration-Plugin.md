@@ -37,6 +37,6 @@ Use the **JIRA Integration** plugin to create JIRA items for failed tests direct
 #### Technical Support
 SmartBear does not provide technical support for the plugin.
 
-If you have issues using the plugin, check out the [Troubleshooting](Troubleshooting) topic, or try searching the [SmartBear Community](http://community.smartbear.com/) for solution.
+If you have issues using the plugin, check out the [Troubleshooting](Troubleshooting) topic, or try searching the [SmartBear Community](http://community.smartbear.com/) for solution.  If that does not help, contact the [SmartBear Support Team](http://support.smartbear.com/message/?prod=ReadyAPI).
 
 You can also change the sources from the GitHub repository and recompile the plugin yourself.
