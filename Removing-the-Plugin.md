@@ -4,7 +4,7 @@ To remove the plugin:
  
   ![The Plugin Manager toolbar item](/SmartBear/ready-jira-plugin/wiki/images/plugin-manager-toolbar-item.png)
 
-2. The **Plugin Manager** dialog will appear. It lists all the installed Ready! API plugins (see the image below).
+2. In the **Plugin Manager** dialog, select the **Installed** tab. It lists all the installed Ready! API plugins (see the image below).
 
 3. In the dialog, select the **JIRA Integration Plugin** and click **Uninstall Plugin**.
 

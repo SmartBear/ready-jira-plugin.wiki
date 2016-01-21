@@ -2,15 +2,15 @@ To install the plugin:
 
 1. Launch Ready! API.
 
-2. Click **Plugin Manager** on the toolbar:
+2. Click **Plugins** on the toolbar:
 
-  ![Plugin Manager Toolbar Item](/SmartBear/ready-jira-plugin/wiki/images/plugin-manager-toolbar-item.png)
+  ![Plugins Toolbar Item](/SmartBear/ready-jira-plugin/wiki/images/plugin-manager-toolbar-item.png)
 
-3. This will invoke the Plugin Manager dialog box. Click **Browse Plugin Repository** in it:
+3. This will invoke the Plugin Manager dialog box. Select the **Available** tab:
  
-  ![Plugin Manager Dialog](/SmartBear/ready-jira-plugin/wiki/images//plugin-manager-dialog.png)
+  ![Plugin Manager Dialog](/SmartBear/ready-jira-plugin/wiki/images/plugin-manager-dialog.png)
 
-4. The **Plugin Browser** dialog will appear. It lists available plugins (see the image below).
+4. This lists available plugins (see the image below).
 
   In the dialog:
   * Find the **JIRA Integration Plugin**, and 

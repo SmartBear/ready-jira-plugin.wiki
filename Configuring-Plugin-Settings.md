@@ -20,7 +20,9 @@ You need to configure the plugin before using it:
 
   * **JIRA server URL** – The URL of the JIRA instance you use. If you do not know the URL, ask your system administrator for help.
 
-  **Important:** Make sure to enter the protocol name properly. JIRA SaaS uses _http**s**://_, not _http://_. Specifying the HTTP protocol in the URL will cause issues.
+    **Important:** Make sure to enter the protocol name properly. JIRA SaaS uses _http**s**://_, not _http://_. Specifying the HTTP protocol in the URL will cause issues.
+
+  * **Hide released versions** - Enable this option to exclude released versions from the **Fix Version** field.
 
 4. Click **OK** to save the changes and to close the dialog.
 
