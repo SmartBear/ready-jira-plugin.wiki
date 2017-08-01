@@ -1,8 +1,8 @@
-The plugin adds the JIRA button to the Ready! API toolbar. You click this button to create JIRA items directly from Ready! API. 
+The plugin adds the JIRA button to the ReadyAPI toolbar. You click this button to create JIRA items directly from ReadyAPI. 
 
 The entire procedure is as follows:
 
-1. Run your test in Ready! API. You can create an item after the test is over. 
+1. Run your test in ReadyAPI. You can create an item after the test is over. 
 
 2. Make sure a test step, test case, test suite or test project is selected in the Navigator panel (it is on the left of the application window).
 
@@ -16,7 +16,7 @@ The entire procedure is as follows:
 
   In the dialog, select your JIRA project and item type, and click **OK**.
 
-4. Ready! API will read information about item fields from JIRA and will display the dialog, where you can specify these fields’ values:
+4. ReadyAPI will read information about item fields from JIRA and will display the dialog, where you can specify these fields’ values:
 
   ![Specify JIRA item fields](/SmartBear/ready-jira-plugin/wiki/images/new-jira-bug-dialog.png)
 

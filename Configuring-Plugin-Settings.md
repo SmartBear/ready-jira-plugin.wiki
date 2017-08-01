@@ -1,10 +1,10 @@
 You need to configure the plugin before using it:
 
-1. In Ready! API, click **Preferences** on the toolbar:
+1. In ReadyAPI, click **Preferences** on the toolbar:
  
   ![The Preferences toolbar item](/SmartBear/ready-jira-plugin/wiki/images/preferences-toolbar-item.png)
 
-   This will open the Ready! API Preferences dialog (see the image below).
+   This will open the ReadyAPI Preferences dialog (see the image below).
 
 2. To view the plugin settings, select **JIRA** from the menu on the left of the dialog. You will see the settings on the right:
 
