@@ -1,7 +1,7 @@
 You need to configure the plugin before using it:
 
 1. In ReadyAPI, click **Preferences** on the toolbar:
- 
+
   ![The Preferences toolbar item](/SmartBear/ready-jira-plugin/wiki/images/preferences-toolbar-item.png)
 
    This will open the ReadyAPI Preferences dialog (see the image below).
@@ -13,10 +13,12 @@ You need to configure the plugin before using it:
 3. Specify the following values:
 
   * **Username** – Your user account in JIRA.
-
+  
     **Important:** Specify your user account, not the email that you specify to login to JIRA in a web browser. You can find the user name your JIRA profile’s settings.
 
-  * **Password** – The password that you use for logging in.
+  * **API Token or Password** – The password that you use for logging in.
+
+    **Important**:  For **JIRA Cloud** users, API tokens are the only way to connect to JIRA from ReadyAPI. **JIRA Server** users can use either API tokens or passwords.  For information on how to generate an API token, see https://confluence.atlassian.com/cloud/api-tokens-938839638.html.   
 
   * **JIRA server URL** – The URL of the JIRA instance you use. If you do not know the URL, ask your system administrator for help.
 

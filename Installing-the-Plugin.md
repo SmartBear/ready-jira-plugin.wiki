@@ -4,8 +4,8 @@ To install the plugin:
 
 2. Switch to the **Integrations** tab.
 
-3. Find the **JIRA Integration Plugin** in the **Available Integrations** section and click **Install**:
- 
+3. Find the **JIRA Integration Plugin** in the **All Available Integrations** section and click **Install**:
+
   ![Plugins Toolbar Item](/SmartBear/ready-jira-plugin/wiki/images/installing-plugin.png)
 
   ReadyAPI will ask your confirmation for downloading and installing the plugin:
@@ -15,7 +15,7 @@ To install the plugin:
   Click **Yes**. 
 
   ReadyAPI will copy the plugin to your computer and install it.
-  
+
   **Note:** copying and installing may take some time.
 
    ReadyAPI will display a message informing you that the plugin has been installed successfully.
