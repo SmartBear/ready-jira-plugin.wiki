@@ -12,9 +12,9 @@ You need to configure the plugin before using it:
 
 3. Specify the following values:
 
-  * **Username** – Your user account in JIRA.
+  * **Username** – The email you use to log in to JIRA. 
   
-    **Important:** Specify your user account, not the email that you specify to login to JIRA in a web browser. You can find the user name your JIRA profile’s settings.
+    **Important:** Specify your email, not the user account name.
 
   * **API Token or Password** – The password that you use for logging in.
 
