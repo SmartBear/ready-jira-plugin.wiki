@@ -11,7 +11,7 @@ Use the **Jira Integration** plugin to create Jira items for failed tests direct
 <table>
 <tr>
 <td>Jira versions:</td>
-<td>Jira Cloud and Jira server 5.x, 6.x</td>
+<td>Jira Cloud and Jira server 8.x, 9.2</td>
 </tr>
 <tr>
 <td><nobr>ReadyAPI versions:</nobr></td>
