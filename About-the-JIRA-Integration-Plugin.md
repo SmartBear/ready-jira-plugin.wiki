@@ -2,7 +2,7 @@ Use the **Jira Integration** plugin to create Jira items for failed tests direct
 
 #### Plugin Info
 * Author: SmartBear Software (<http://smartbear.com>)
-* Plugin version: 1.6.1
+* Plugin version: 1.6.5
 * GitHub repository:  <https://github.com/SmartBear/ready-jira-plugin>
 
 
