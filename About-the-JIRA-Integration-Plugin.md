@@ -15,7 +15,7 @@ Use the **Jira Integration** plugin to create Jira items for failed tests direct
 </tr>
 <tr>
 <td><nobr>ReadyAPI versions:</nobr></td>
-<td>1.2.2 and later</td>
+<td>3.47 and later</td>
 </tr>
 <tr>
 <td>Pro license:</td>
